@@ -1,2 +1,8 @@
-# Docker / service runtime data
+# Docker runtime data
 project/db-data/
+db-data/
+**/mnesia/
+*.wal
+WiredTiger*
+node_modules/
+vendor/
