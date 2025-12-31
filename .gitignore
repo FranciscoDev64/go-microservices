@@ -1,8 +1,6 @@
-# Docker runtime data
+# Docker runtime data (NEVER COMMIT)
 project/db-data/
 db-data/
 **/mnesia/
 *.wal
 WiredTiger*
-node_modules/
-vendor/
